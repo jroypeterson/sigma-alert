@@ -64,6 +64,19 @@
     "sub_subsector": "",
     "core": "Y"
   },
+  "ANT": {
+    "position": "Portfolio",
+    "position_date": "2026-11-30",
+    "first_buy_date": "",
+    "average_cost": 83.0,
+    "shares": 100.0,
+    "notes": "auto-added by sync-held 2026-11-30: held at Fidelity, no positions row existed",
+    "name": "Anthropic PBC",
+    "sector": "Tech",
+    "subsector": "AI Models & Platforms",
+    "sub_subsector": "",
+    "core": ""
+  },
   "ATEC": {
     "position": "Portfolio",
     "position_date": "2026-09-26",
