@@ -4405,7 +4405,7 @@
     "subsector": "Biotech",
     "sub_subsector": "",
     "core": "",
-    "commercial": ""
+    "commercial": "Y"
   },
   "KURA": {
     "name": "Kura Oncology Inc",
@@ -5733,7 +5733,7 @@
     "subsector": "Biotech",
     "sub_subsector": "",
     "core": "Y",
-    "commercial": ""
+    "commercial": "Y"
   },
   "PD": {
     "name": "Pagerduty Inc",
@@ -7237,7 +7237,7 @@
     "subsector": "Biotech",
     "sub_subsector": "",
     "core": "",
-    "commercial": ""
+    "commercial": "Y"
   },
   "CNTN": {
     "name": "Canton Strategic Holdings Inc",
@@ -9029,7 +9029,7 @@
     "subsector": "Specialty & Generic Pharma",
     "sub_subsector": "",
     "core": "",
-    "commercial": ""
+    "commercial": "Y"
   },
   "CLDI": {
     "name": "Calidi Biotherapeutics, Inc.",
