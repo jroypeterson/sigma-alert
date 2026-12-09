@@ -4067,6 +4067,72 @@
           "reason": "stale_bar"
         }
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "mode": "close",
+      "skipped": [
+        {
+          "ticker": "ACH",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "ACVA",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "AES",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "AMBUB.DC",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "ANT",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "BTC-USD",
+          "reason": "gap_before_today"
+        },
+        {
+          "ticker": "CARA",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "CSU",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "FI",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "GETIB.SS",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "ITGR",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "KVUE",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "SECTB.SS",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "TECH",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "VVVV",
+          "reason": "insufficient_history"
+        }
+      ]
     }
   ]
 }
