@@ -1,8 +1,8 @@
 # Sigma-Alert Watchlist
 # Synced from Coverage Manager (HC Services, MedTech, S&P 500) + index/sector/global/healthcare/tech/commodity ETFs + macro
-# Last synced: 2026-12-07
+# Last synced: 2026-12-09
 
-# --- Healthcare Services (86 tickers) ---
+# --- Healthcare Services (83 tickers) ---
 ACH
 ACHC
 ADUS
@@ -17,7 +17,6 @@ AVAH
 BKD
 BTSG
 CAH
-CARA
 CERT
 CHE
 CI
@@ -26,7 +25,6 @@ CNC
 CON
 COR
 CRL
-CRW.L
 CVS
 CVSG.L
 CYH
@@ -73,7 +71,6 @@ PNTG
 PRVA
 RDNT
 RDOR3
-RHC.AX
 SCI
 SDGR
 SECARE.SS
@@ -90,7 +87,7 @@ VMD
 WAY
 ZTS
 
-# --- MedTech (139 tickers) ---
+# --- MedTech (137 tickers) ---
 1SXP.DE
 4543.T
 6869.T
@@ -130,7 +127,6 @@ COO
 CSTL
 CTEC.LN
 DAE
-DAVI
 DHR
 DIA.MI
 DXCM
@@ -224,7 +220,6 @@ UFPT
 VCEL
 VCYT
 VREX
-VVVV
 WAT
 WST
 XRAY

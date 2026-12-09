@@ -1,5 +1,5 @@
 # Healthcare Services — Coverage Manager
-# Last updated: 2026-12-07
+# Last updated: 2026-12-09
 ACH
 ACHC
 ADUS
@@ -14,7 +14,6 @@ AVAH
 BKD
 BTSG
 CAH
-CARA
 CERT
 CHE
 CI
@@ -23,7 +22,6 @@ CNC
 CON
 COR
 CRL
-CRW.L
 CVS
 CVSG.L
 CYH
@@ -70,7 +68,6 @@ PNTG
 PRVA
 RDNT
 RDOR3
-RHC.AX
 SCI
 SDGR
 SECARE.SS
