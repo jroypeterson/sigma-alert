@@ -413,7 +413,7 @@
     "subsector": "Biotech",
     "sub_subsector": "",
     "core": "",
-    "commercial": ""
+    "commercial": "Y"
   },
   "A": {
     "name": "Agilent Technologies, Inc.",
@@ -5733,7 +5733,7 @@
     "subsector": "Biotech",
     "sub_subsector": "",
     "core": "Y",
-    "commercial": "Y"
+    "commercial": ""
   },
   "PD": {
     "name": "Pagerduty Inc",
@@ -5933,7 +5933,7 @@
     "subsector": "Biotech",
     "sub_subsector": "",
     "core": "",
-    "commercial": ""
+    "commercial": "Y"
   },
   "PRCT": {
     "name": "PROCEPT BioRobotics Corporation",
@@ -6765,7 +6765,7 @@
     "subsector": "Biotech",
     "sub_subsector": "",
     "core": "Y",
-    "commercial": ""
+    "commercial": "Y"
   },
   "SMWB": {
     "name": "Similarweb Ltd",
