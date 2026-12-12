@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-11T05:59:32-05:00",
+  "generated_at": "2026-12-12T06:18:21-05:00",
   "mode": "close",
-  "ref_date": "2026-12-11",
+  "ref_date": "2026-12-12",
   "assets": [
     {
       "ticker": "SPYM",
       "name": "S&P 500",
       "weighting": "market-cap weighted",
       "group": "US Indices",
-      "today_pct": -2.9429031648345476,
-      "ytd_pct": 4.011404487655539,
-      "prior_year_pct": 17.791932610849674,
+      "today_pct": 0.2740564518173379,
+      "ytd_pct": 4.296458132334706,
+      "prior_year_pct": 17.791943023851825,
       "prior_year_label": "2025"
     },
     {
@@ -18,8 +18,8 @@
       "name": "Dow Jones",
       "weighting": "price-weighted",
       "group": "US Indices",
-      "today_pct": -3.1560321786093546,
-      "ytd_pct": 3.547496965204179,
+      "today_pct": -0.27869220769957065,
+      "ytd_pct": 3.258918159894206,
       "prior_year_pct": 14.705998812992316,
       "prior_year_label": "2025"
     },
@@ -28,9 +28,9 @@
       "name": "Nasdaq 100",
       "weighting": "market-cap weighted",
       "group": "US Indices",
-      "today_pct": -3.2263040243389924,
-      "ytd_pct": 3.3280352613722703,
-      "prior_year_pct": 20.772558661999927,
+      "today_pct": 1.259884926631417,
+      "ytd_pct": 4.629849602614695,
+      "prior_year_pct": 20.77254412062261,
       "prior_year_label": "2025"
     },
     {
@@ -38,8 +38,8 @@
       "name": "Wilshire 5000",
       "weighting": "market-cap weighted",
       "group": "US Indices",
-      "today_pct": -2.9296869536966015,
-      "ytd_pct": 3.349005596451423,
+      "today_pct": 0.24088165678702772,
+      "ytd_pct": 3.5979543934050735,
       "prior_year_pct": 15.666706963449714,
       "prior_year_label": "2025"
     },
@@ -48,8 +48,8 @@
       "name": "Russell 2000",
       "weighting": "market-cap weighted",
       "group": "US Indices",
-      "today_pct": -2.9921120244113837,
-      "ytd_pct": 6.894694942495516,
+      "today_pct": -0.25895361573878484,
+      "ytd_pct": 6.617887264908981,
       "prior_year_pct": 11.288428181003608,
       "prior_year_label": "2025"
     },
@@ -58,8 +58,8 @@
       "name": "Energy",
       "weighting": "market-cap weighted",
       "group": "Sectors",
-      "today_pct": -1.6396032860562675,
-      "ytd_pct": 40.94071457080236,
+      "today_pct": -4.806604914544979,
+      "ytd_pct": 34.16625125764736,
       "prior_year_pct": 7.876279745509093,
       "prior_year_label": "2025"
     },
@@ -68,8 +68,8 @@
       "name": "Materials",
       "weighting": "market-cap weighted",
       "group": "Sectors",
-      "today_pct": -3.920430334402647,
-      "ytd_pct": 11.111183055321026,
+      "today_pct": 0.22110675447550251,
+      "ytd_pct": 11.356857386033981,
       "prior_year_pct": 9.943335226998641,
       "prior_year_label": "2025"
     },
@@ -78,9 +78,9 @@
       "name": "Utilities",
       "weighting": "market-cap weighted",
       "group": "Sectors",
-      "today_pct": -1.9213177702065523,
-      "ytd_pct": 2.541681517057888,
-      "prior_year_pct": 16.024351526664475,
+      "today_pct": -2.495335047040963,
+      "ytd_pct": -0.017086120432609986,
+      "prior_year_pct": 16.02437439094981,
       "prior_year_label": "2025"
     },
     {
@@ -88,9 +88,9 @@
       "name": "Consumer Staples",
       "weighting": "market-cap weighted",
       "group": "Sectors",
-      "today_pct": -1.6194285342195753,
-      "ytd_pct": 17.9740277993705,
-      "prior_year_pct": 1.5161437515942533,
+      "today_pct": -0.7007061029383562,
+      "ytd_pct": 17.147364859318344,
+      "prior_year_pct": 1.5161539141648959,
       "prior_year_label": "2025"
     },
     {
@@ -98,8 +98,8 @@
       "name": "Industrials",
       "weighting": "market-cap weighted",
       "group": "Sectors",
-      "today_pct": -3.6303209459688803,
-      "ytd_pct": 5.567473136857339,
+      "today_pct": 0.6586187499759321,
+      "ytd_pct": 6.262760308812487,
       "prior_year_pct": 19.34699840696684,
       "prior_year_label": "2025"
     },
@@ -108,8 +108,8 @@
       "name": "Real Estate",
       "weighting": "market-cap weighted",
       "group": "Sectors",
-      "today_pct": -1.8778321645429072,
-      "ytd_pct": 10.073950405468114,
+      "today_pct": 0.4611500296635159,
+      "ytd_pct": 10.581556460414735,
       "prior_year_pct": 2.629927673908682,
       "prior_year_label": "2025"
     },
@@ -118,8 +118,8 @@
       "name": "Communications",
       "weighting": "market-cap weighted",
       "group": "Sectors",
-      "today_pct": -1.6256490193342872,
-      "ytd_pct": -6.10902479992199,
+      "today_pct": 1.3238424119391075,
+      "ytd_pct": -4.8660562492401285,
       "prior_year_pct": 23.078448126323874,
       "prior_year_label": "2025"
     },
@@ -128,9 +128,9 @@
       "name": "Health Care",
       "weighting": "market-cap weighted",
       "group": "Sectors",
-      "today_pct": -2.2686460063827742,
-      "ytd_pct": 17.48539327098521,
-      "prior_year_pct": 14.503715959887744,
+      "today_pct": -0.10019632397728782,
+      "ytd_pct": 17.367677225717422,
+      "prior_year_pct": 14.503702875903524,
       "prior_year_label": "2025"
     },
     {
@@ -138,9 +138,9 @@
       "name": "Technology",
       "weighting": "market-cap weighted",
       "group": "Sectors",
-      "today_pct": -4.146203997884428,
-      "ytd_pct": 7.491979572627508,
-      "prior_year_pct": 24.60593219384238,
+      "today_pct": 1.212717518149004,
+      "ytd_pct": 8.79555363950991,
+      "prior_year_pct": 24.605940451544935,
       "prior_year_label": "2025"
     },
     {
@@ -148,8 +148,8 @@
       "name": "Consumer Discretionary",
       "weighting": "market-cap weighted",
       "group": "Sectors",
-      "today_pct": -2.0135365371909617,
-      "ytd_pct": -3.633739918100154,
+      "today_pct": 0.7957293003306205,
+      "ytd_pct": -2.866925350995666,
       "prior_year_pct": 7.370740111254214,
       "prior_year_label": "2025"
     },
@@ -158,9 +158,9 @@
       "name": "Financials",
       "weighting": "market-cap weighted",
       "group": "Sectors",
-      "today_pct": -2.7224245075154627,
-      "ytd_pct": 1.038300670791556,
-      "prior_year_pct": 14.90234206023144,
+      "today_pct": -0.6584905939484539,
+      "ytd_pct": 0.372972964589036,
+      "prior_year_pct": 14.902351368198751,
       "prior_year_label": "2025"
     },
     {
@@ -168,8 +168,8 @@
       "name": "MSCI All-Country World",
       "weighting": "market-cap weighted",
       "group": "Global Equity",
-      "today_pct": -2.993975118178042,
-      "ytd_pct": 4.177997326555833,
+      "today_pct": 0.16388221110641904,
+      "ytd_pct": 4.348726532060978,
       "prior_year_pct": 22.41318945019376,
       "prior_year_label": "2025"
     },
@@ -178,8 +178,8 @@
       "name": "Developed ex-US",
       "weighting": "market-cap weighted",
       "group": "Global Equity",
-      "today_pct": -3.241653195314743,
-      "ytd_pct": 4.195269283593928,
+      "today_pct": -0.06091122699873096,
+      "ytd_pct": 4.131802666598659,
       "prior_year_pct": 31.54781223183131,
       "prior_year_label": "2025"
     },
@@ -188,8 +188,8 @@
       "name": "Emerging Markets",
       "weighting": "market-cap weighted",
       "group": "Global Equity",
-      "today_pct": -3.389830508474576,
-      "ytd_pct": 4.727238473260442,
+      "today_pct": 0.5263144509834156,
+      "ytd_pct": 5.278433063461076,
       "prior_year_pct": 33.98021511224664,
       "prior_year_label": "2025"
     },
@@ -198,9 +198,9 @@
       "name": "Developed Europe",
       "weighting": "market-cap weighted",
       "group": "Global Equity",
-      "today_pct": -3.1749708116199553,
-      "ytd_pct": 2.773631266097491,
-      "prior_year_pct": 35.837366059551165,
+      "today_pct": -0.03564070327845523,
+      "ytd_pct": 2.7369924504822865,
+      "prior_year_pct": 35.837387308270316,
       "prior_year_label": "2025"
     },
     {
@@ -208,8 +208,8 @@
       "name": "Japan",
       "weighting": "market-cap weighted",
       "group": "Global Equity",
-      "today_pct": -3.339993391583234,
-      "ytd_pct": 8.475726336374944,
+      "today_pct": 0.13776001118265513,
+      "ytd_pct": 8.625162509106401,
       "prior_year_pct": 25.840578991069684,
       "prior_year_label": "2025"
     },
@@ -218,8 +218,8 @@
       "name": "South Korea",
       "weighting": "market-cap weighted",
       "group": "Global Equity",
-      "today_pct": -5.256534470692677,
-      "ytd_pct": 47.01706529637867,
+      "today_pct": -0.3778026403161718,
+      "ytd_pct": 46.461630941973596,
       "prior_year_pct": 95.33032375580927,
       "prior_year_label": "2025"
     },
@@ -228,9 +228,9 @@
       "name": "China Large-Cap",
       "weighting": "market-cap weighted",
       "group": "Global Equity",
-      "today_pct": -1.2779540839625858,
-      "ytd_pct": -18.69414472337739,
-      "prior_year_pct": 28.948119121080406,
+      "today_pct": 1.8122960286593641,
+      "ytd_pct": -17.22064193713163,
+      "prior_year_pct": 28.94811077613641,
       "prior_year_label": "2025"
     },
     {
@@ -238,8 +238,8 @@
       "name": "India",
       "weighting": "market-cap weighted",
       "group": "Global Equity",
-      "today_pct": -1.2054989410604484,
-      "ytd_pct": -2.960219235348333,
+      "today_pct": 1.6396579558474071,
+      "ytd_pct": -1.3690987497038405,
       "prior_year_pct": 2.6785711697583783,
       "prior_year_label": "2025"
     },
@@ -248,8 +248,8 @@
       "name": "Biotech",
       "weighting": "equal-weighted",
       "group": "Healthcare",
-      "today_pct": -2.516825590201523,
-      "ytd_pct": 28.461907901923194,
+      "today_pct": -0.09585499781425251,
+      "ytd_pct": 28.338770742911656,
       "prior_year_pct": 35.89314394806659,
       "prior_year_label": "2025"
     },
@@ -258,9 +258,9 @@
       "name": "Biotech",
       "weighting": "market-cap weighted",
       "group": "Healthcare",
-      "today_pct": -2.787022912290845,
-      "ytd_pct": 29.91208646217307,
-      "prior_year_pct": 27.980243146837214,
+      "today_pct": -0.25564827701072074,
+      "ytd_pct": 29.579956725117622,
+      "prior_year_pct": 27.98023990627228,
       "prior_year_label": "2025"
     },
     {
@@ -268,9 +268,9 @@
       "name": "Medical Devices",
       "weighting": "market-cap weighted",
       "group": "Healthcare",
-      "today_pct": -2.668564355864502,
-      "ytd_pct": -11.63163772533954,
-      "prior_year_pct": 6.883078831701747,
+      "today_pct": 1.5719258357575823,
+      "ytd_pct": -10.242552608108294,
+      "prior_year_pct": 6.883064753796877,
       "prior_year_label": "2025"
     },
     {
@@ -278,9 +278,9 @@
       "name": "Healthcare Services",
       "weighting": "equal-weighted",
       "group": "Healthcare",
-      "today_pct": -1.8462478390282204,
-      "ytd_pct": 30.457898411576434,
-      "prior_year_pct": 18.835151905658527,
+      "today_pct": -0.17229538799819336,
+      "ytd_pct": 30.233134775312077,
+      "prior_year_pct": 18.835143414138074,
       "prior_year_label": "2025"
     },
     {
@@ -288,9 +288,9 @@
       "name": "Healthcare Providers",
       "weighting": "market-cap weighted",
       "group": "Healthcare",
-      "today_pct": -2.185024984082461,
-      "ytd_pct": 16.531747737612726,
-      "prior_year_pct": 0.9170603284672093,
+      "today_pct": -1.0628718616967068,
+      "ytd_pct": 15.293173813836209,
+      "prior_year_pct": 0.9170440911417678,
       "prior_year_label": "2025"
     },
     {
@@ -298,9 +298,9 @@
       "name": "Pharma (25 large-cap)",
       "weighting": "market-cap weighted",
       "group": "Healthcare",
-      "today_pct": -2.0522970892886683,
-      "ytd_pct": 16.71170774681,
-      "prior_year_pct": 21.99671996908118,
+      "today_pct": 0.008450605085240242,
+      "ytd_pct": 16.72157059231992,
+      "prior_year_pct": 21.99674236278463,
       "prior_year_label": "2025"
     },
     {
@@ -308,9 +308,9 @@
       "name": "Pharma (US diversified)",
       "weighting": "market-cap weighted",
       "group": "Healthcare",
-      "today_pct": -2.9237067496268954,
-      "ytd_pct": 26.38563263694061,
-      "prior_year_pct": 31.685793060408834,
+      "today_pct": 0.037647920496323525,
+      "ytd_pct": 26.433225673572302,
+      "prior_year_pct": 31.685788978354072,
       "prior_year_label": "2025"
     },
     {
@@ -318,8 +318,8 @@
       "name": "Pharma (large-cap index)",
       "weighting": "market-cap weighted",
       "group": "Healthcare",
-      "today_pct": -2.2253447041505314,
-      "ytd_pct": 18.93216176825786,
+      "today_pct": 0.0022423310909414746,
+      "ytd_pct": 18.93482862109832,
       "prior_year_pct": 20.509858263980348,
       "prior_year_label": "2025"
     },
@@ -328,8 +328,8 @@
       "name": "Mag-7: AAPL, NVDA, MSFT, AMZN",
       "weighting": "equal-weighted",
       "group": "Tech Themes",
-      "today_pct": -2.605708011186129,
-      "ytd_pct": -5.3668904861472,
+      "today_pct": 0.7689897004393075,
+      "ytd_pct": -4.639171620780223,
       "prior_year_pct": 22.98476188308529,
       "prior_year_label": "2025"
     },
@@ -338,8 +338,8 @@
       "name": "Semis: NVDA, TSM, AVGO",
       "weighting": "market-cap weighted",
       "group": "Tech Themes",
-      "today_pct": -5.110615713274838,
-      "ytd_pct": 14.816867416789117,
+      "today_pct": 3.2745674296122886,
+      "ytd_pct": 18.576623160920416,
       "prior_year_pct": 49.17231621384963,
       "prior_year_label": "2025"
     },
@@ -348,8 +348,8 @@
       "name": "Semis broad: AVGO, AMD, MU",
       "weighting": "market-cap weighted",
       "group": "Tech Themes",
-      "today_pct": -5.023974478254678,
-      "ytd_pct": 28.472283024708794,
+      "today_pct": 3.891559960436666,
+      "ytd_pct": 33.47185895115724,
       "prior_year_pct": 40.737269850957624,
       "prior_year_label": "2025"
     },
@@ -358,8 +358,8 @@
       "name": "Software: MSFT, ORCL, PLTR, CRM",
       "weighting": "market-cap weighted",
       "group": "Tech Themes",
-      "today_pct": -3.457472966447623,
-      "ytd_pct": -7.514120708256648,
+      "today_pct": -0.6548726051973092,
+      "ytd_pct": -8.119785395414127,
       "prior_year_pct": 5.563322469646473,
       "prior_year_label": "2025"
     },
@@ -368,9 +368,9 @@
       "name": "Data-center REITs: EQIX, DLR, AMT",
       "weighting": "market-cap weighted",
       "group": "Tech Themes",
-      "today_pct": -3.0100305646238343,
-      "ytd_pct": 10.355475167509036,
-      "prior_year_pct": 28.990720984468815,
+      "today_pct": 0.6896544920278584,
+      "ytd_pct": 11.116546659200448,
+      "prior_year_pct": 28.9907360801585,
       "prior_year_label": "2025"
     },
     {
@@ -378,8 +378,8 @@
       "name": "AI/Tech, semis-heavy: SK Hynix, Samsung, AMD",
       "weighting": "market-cap weighted",
       "group": "Tech Themes",
-      "today_pct": -3.219528983062285,
-      "ytd_pct": 7.5697963584717325,
+      "today_pct": 1.316032229485944,
+      "ytd_pct": 8.985449547741618,
       "prior_year_pct": 31.889034172171176,
       "prior_year_label": "2025"
     },
@@ -388,8 +388,8 @@
       "name": "Gold",
       "weighting": null,
       "group": "Commodities",
-      "today_pct": -4.1308659123982565,
-      "ytd_pct": -14.677899439454823,
+      "today_pct": 0.7836972205846624,
+      "ytd_pct": -14.009232508817378,
       "prior_year_pct": 63.67653308824826,
       "prior_year_label": "2025"
     },
@@ -398,29 +398,9 @@
       "name": "Bitcoin",
       "weighting": null,
       "group": "Commodities",
-      "today_pct": -0.041598554450232854,
-      "ytd_pct": -46.46935621673885,
+      "today_pct": 1.7513284703077046,
+      "ytd_pct": -45.42317605455878,
       "prior_year_pct": -6.3367499689353695,
-      "prior_year_label": "2025"
-    },
-    {
-      "ticker": "DX-Y.NYB",
-      "name": "US Dollar Index",
-      "weighting": null,
-      "group": "Macro",
-      "today_pct": -0.5431981711979269,
-      "ytd_pct": 6.942407541332098,
-      "prior_year_pct": -9.411004964064348,
-      "prior_year_label": "2025"
-    },
-    {
-      "ticker": "CL=F",
-      "name": "WTI Crude Oil",
-      "weighting": null,
-      "group": "Macro",
-      "today_pct": -5.676964128900343,
-      "ytd_pct": 34.517590259247946,
-      "prior_year_pct": -19.938654222484715,
       "prior_year_label": "2025"
     }
   ]
