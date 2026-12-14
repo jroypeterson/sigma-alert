@@ -225,3 +225,36 @@ def test_chunk_moves_a_trailing_group_header_to_the_next_block():
     w._chunk(blocks, "*Head*", ["x" * 50, "_Group_", "y" * 50], max_len=70)
     texts = [b["text"]["text"] for b in blocks]
     assert texts == ["*Head*\n" + "x" * 50, "_Group_\n" + "y" * 50]
+
+
+# --- findability: the Slack header emoji and the page's contents links ------------
+
+def _minimal_snap():
+    return {"week_start": "2026-12-07", "ref_date": "2026-12-11",
+            "generated_at": "2026-12-11 17:00 ET",
+            "coverage": {"current": 1, "total": 1, "missing": []},
+            "names": [], "etf_groups": [], "macro": [], "fred": {}}
+
+
+def test_the_slack_header_leads_with_emoji_and_slack_is_told_to_render_it():
+    payload = w.format_slack(_minimal_snap())
+    head = payload["blocks"][0]
+    assert head["type"] == "header"
+    assert head["text"]["text"].startswith(w.HEADER_EMOJI + " Weekly price summary")
+    assert head["text"]["emoji"] is True
+    assert len(head["text"]["text"]) <= 150          # Slack's header limit
+    assert payload["text"].startswith(w.HEADER_EMOJI)   # the notification line too
+
+
+def test_the_page_contents_sit_under_the_date_line_and_every_link_has_a_target():
+    import re
+    page = w.build_html(_minimal_snap())
+    body = page[page.index("<main>"):page.index("<script>")]
+    sub, toc, tiles = body.index('id="sub"'), body.index('class="toc"'), body.index('id="tiles"')
+    assert sub < toc < tiles                         # below the date line, above the content
+    nav = body[toc:body.index("</nav>")]
+    links = re.findall(r'href="#([\w-]+)"', nav)
+    assert len(links) == 3
+    for target in links:                             # a link to nothing is the failure
+        assert re.search(rf'<h2 id="{target}"', body), target
+    assert len(re.findall(r"<h2 ", body)) == len(links)   # a new section needs a link

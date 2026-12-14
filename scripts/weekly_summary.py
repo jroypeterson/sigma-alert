@@ -308,11 +308,17 @@ def _chunk(blocks, header, lines, max_len=2900):
     blocks.append({"type": "section", "text": {"type": "mrkdwn", "text": "\n".join(chunk)}})
 
 
+# Leads the header so the one weekly post is findable by eye among the week's
+# ~15 daily digests in #stock-price-alerts. JP 2026-12-14: "include some emoji in
+# the header so I can quickly find that price summary".
+HEADER_EMOJI = "\U0001F4C5\U0001F4C8"  # calendar + chart
+
+
 def format_slack(snap: dict) -> dict:
     cov = snap["coverage"]
     week = f"{snap['week_start']} to {snap['ref_date']}"
-    blocks = [{"type": "header", "text": {"type": "plain_text",
-               "text": f"Weekly price summary — week of {snap['week_start']}"}}]
+    blocks = [{"type": "header", "text": {"type": "plain_text", "emoji": True,
+               "text": f"{HEADER_EMOJI} Weekly price summary — week of {snap['week_start']}"}}]
     idx = next((g for g in snap["etf_groups"] if g["group"] == "US Indices"), None)
     lead = ", ".join(f"{r['name']} {_sign(r['week_pct'])}" for r in (idx or {}).get("rows", [])[:3])
     blocks.append({"type": "context", "elements": [{"type": "mrkdwn", "text":
@@ -369,7 +375,7 @@ def format_slack(snap: dict) -> dict:
         shown = ", ".join(cov["missing"][:15]) + (" …" if len(cov["missing"]) > 15 else "")
         foot += f"  No current weekly close for {len(cov['missing'])}: {shown}"
     blocks.append({"type": "context", "elements": [{"type": "mrkdwn", "text": foot}]})
-    return {"text": f"Weekly price summary — {week}", "blocks": blocks}
+    return {"text": f"{HEADER_EMOJI} Weekly price summary — {week}", "blocks": blocks}
 
 
 def post_status(text: str) -> None:
@@ -392,6 +398,7 @@ def build_html(snap: dict) -> str:
 
 
 _HTML_TEMPLATE = r"""<title>__TITLE__</title>
+<meta name="claude:search" content="Weekly price summary for a stock watchlist. Shows the week's index, macro, rates, credit and sector moves, the names with one and two sigma weekly moves, and a sortable, filterable table of every covered name. A market dashboard with tiles, cards and a contents row of jump links.">
 <style>
 :root{--bg:#fbfaf8;--panel:#fff;--ink:#1f1d1a;--muted:#6b665e;--line:#e7e3dc;--up:#1f7a4d;--dn:#b3372e;--upbg:#e5f3ea;--dnbg:#f8e6e3;--chip:#f1eee8;--accent:#3a5a8c}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#171614;--panel:#1f1e1b;--ink:#ece8e1;--muted:#a19b91;--line:#34312c;--up:#5cc98f;--dn:#f07b6f;--upbg:#1d3326;--dnbg:#3a211e;--chip:#2a2824;--accent:#8fb0e3}}
@@ -422,17 +429,21 @@ tr:last-child td{border-bottom:0}
 .ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}
 select,input{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:5px 8px;font:inherit}
 .note{color:var(--muted);font-size:12px;margin-top:8px}
+.toc{font-size:13px;margin-top:8px;display:flex;flex-wrap:wrap;gap:4px 14px}
+.toc a{color:var(--accent);text-decoration:none}.toc a:hover{text-decoration:underline}
+h2{scroll-margin-top:12px}
 @media (max-width:600px){.nm{max-width:120px}.bar{width:60px}}
 </style>
 <main>
 <h1>Weekly Price Summary</h1>
 <div class="sub" id="sub"></div>
+<nav class="toc" aria-label="Contents"><a href="#sec-sigma">Sigma moves</a><a href="#sec-market">Indices, macro, rates and sectors</a><a href="#sec-names">Every covered name</a></nav>
 <div class="tiles" id="tiles"></div>
-<h2>Weekly sigma moves</h2>
+<h2 id="sec-sigma">Weekly sigma moves</h2>
 <div class="grid" id="alerts"></div>
-<h2>Indices, macro, rates and sectors — week</h2>
+<h2 id="sec-market">Indices, macro, rates and sectors — week</h2>
 <div class="grid" id="mkt"></div>
-<h2>Every covered name</h2>
+<h2 id="sec-names">Every covered name</h2>
 <div class="card">
 <div class="ctl"><select id="cat"></select><input id="q" placeholder="Filter ticker or name" size="18"><span class="sub" id="cnt"></span></div>
 <table id="all"><thead><tr><th class="l" data-k="ticker">Ticker</th><th class="l" data-k="name">Name</th><th data-k="week_pct">Week</th><th></th><th data-k="z">z</th><th data-k="price">Price</th><th data-k="ytd_pct">YTD</th><th data-k="pct_of_high">% of 52w hi</th></tr></thead><tbody></tbody></table>
@@ -483,6 +494,9 @@ function render(){const c=$("cat").value,q=$("q").value.trim().toLowerCase();
   document.querySelector("#all tbody").innerHTML=rows.map(r=>`<tr><td><span class="tk">${esc(r.ticker)}</span></td><td class="l nm">${esc(r.name)}${r.through?` <span class="sub">thru ${esc(r.through)}</span>`:""}</td><td class="${cls(r.week_pct)}">${pct(r.week_pct)}</td><td>${bar(r.week_pct)}</td><td>${r.z>0?"+":""}${r.z.toFixed(2)}</td><td>${r.price.toFixed(2)}</td><td class="${cls(r.ytd_pct)}">${pct(r.ytd_pct)}</td><td>${r.pct_of_high==null?"—":r.pct_of_high.toFixed(0)+"%"}</td></tr>`).join("")}
 document.querySelectorAll("#all th[data-k]").forEach(th=>th.onclick=()=>{const k=th.dataset.k;sortD=k===sortK?-sortD:(k==="ticker"||k==="name"?1:-1);sortK=k;render()});
 $("cat").onchange=render;$("q").oninput=render;render();
+// Contents links scroll in script: a bare #fragment can navigate the host frame
+// instead of this page when it is served inside the artifact viewer.
+document.querySelectorAll(".toc a").forEach(a=>a.onclick=e=>{const t=$(a.getAttribute("href").slice(1));if(t){e.preventDefault();t.scrollIntoView({block:"start"})}});
 $("foot").textContent=`Weekly z = (week return − n·μ) / (σ·√n), with μ, σ the trailing-252-day daily return distribution and n the sessions traded this week; the √n scaling assumes independent daily returns. Prices are local-currency closes. `+(S.coverage.missing.length?`No current weekly close for ${S.coverage.missing.length}: ${S.coverage.missing.join(", ")}.`:"");
 </script>
 """
