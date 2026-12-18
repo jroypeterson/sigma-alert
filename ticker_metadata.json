@@ -567,14 +567,6 @@
     "core": "",
     "commercial": ""
   },
-  "ACVA": {
-    "name": "ACV Auctions Inc",
-    "sector": "Consumer",
-    "subsector": "",
-    "sub_subsector": "",
-    "core": "",
-    "commercial": ""
-  },
   "ADAG": {
     "name": "Adagene Inc",
     "sector": "Biopharma",
@@ -3453,7 +3445,7 @@
     "subsector": "Biotech",
     "sub_subsector": "",
     "core": "",
-    "commercial": "Y"
+    "commercial": ""
   },
   "GLSI": {
     "name": "Greenwich Lifesciences Inc",
@@ -5495,10 +5487,10 @@
     "core": "",
     "commercial": ""
   },
-  "ACH": {
+  "ACCH": {
     "name": "Accendra Health (fma Owens and Minor)",
     "sector": "Healthcare Services",
-    "subsector": "Distributors",
+    "subsector": "Post-Acute",
     "sub_subsector": "",
     "core": "Y",
     "commercial": ""
