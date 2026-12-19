@@ -2,6 +2,7 @@
   "tickers": {
     "ABNB": "not_in_metadata",
     "ACGL": "not_in_metadata",
+    "ACH": "not_in_metadata",
     "ACN": "not_in_metadata",
     "ADM": "not_in_metadata",
     "ADP": "not_in_metadata",
@@ -391,5 +392,5 @@
     "YUM": "not_in_metadata",
     "ZBRA": "not_in_metadata"
   },
-  "updated": "2026-12-17T19:50:56.815790-05:00"
+  "updated": "2026-12-18T19:45:07.421527-05:00"
 }
