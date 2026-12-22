@@ -1,5 +1,5 @@
 # S&P 500 Constituents
-# Last updated: 2026-10-16
+# Last updated: 2026-12-22
 # Check for reconstitution updates quarterly (March, June, September, December)
 # Source: Coverage Manager index membership (S&P 500; fund holdings disclosure)
 A
@@ -16,7 +16,6 @@ ADP
 ADSK
 AEE
 AEP
-AES
 AFL
 AIG
 AIZ
@@ -43,7 +42,6 @@ APH
 APO
 APP
 APTV
-ARE
 ARES
 ATO
 AVGO
@@ -286,6 +284,7 @@ LIN
 LITE
 LLY
 LMT
+LNG
 LNT
 LOW
 LRCX
@@ -312,7 +311,6 @@ MLM
 MMM
 MNST
 MO
-MOS
 MPC
 MPWR
 MRK
@@ -394,6 +392,7 @@ RF
 RJF
 RL
 RMD
+ROIV
 ROK
 ROL
 ROP
@@ -409,6 +408,7 @@ SJM
 SKYD
 SLB
 SMCI
+SN
 SNA
 SNDK
 SNPS
