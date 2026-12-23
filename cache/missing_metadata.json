@@ -8,7 +8,6 @@
     "ADP": "not_in_metadata",
     "AEE": "not_in_metadata",
     "AEP": "not_in_metadata",
-    "AES": "not_in_metadata",
     "AFL": "not_in_metadata",
     "AFX.DE": "not_in_metadata",
     "AIG": "not_in_metadata",
@@ -223,6 +222,7 @@
     "LHX": "not_in_metadata",
     "LII": "not_in_metadata",
     "LMT": "not_in_metadata",
+    "LNG": "not_in_metadata",
     "LNT": "not_in_metadata",
     "LONN.CH": "not_in_metadata",
     "LOW": "not_in_metadata",
@@ -244,7 +244,6 @@
     "MMM": "not_in_metadata",
     "MNST": "not_in_metadata",
     "MO": "not_in_metadata",
-    "MOS": "not_in_metadata",
     "MPC": "not_in_metadata",
     "MPWR": "not_in_metadata",
     "MRSH": "not_in_metadata",
@@ -326,6 +325,7 @@
     "SKYD": "not_in_metadata",
     "SLB": "not_in_metadata",
     "SMCI": "not_in_metadata",
+    "SN": "not_in_metadata",
     "SNA": "not_in_metadata",
     "SNPS": "not_in_metadata",
     "SO": "not_in_metadata",
@@ -392,5 +392,5 @@
     "YUM": "not_in_metadata",
     "ZBRA": "not_in_metadata"
   },
-  "updated": "2026-12-21T21:46:33.526225-05:00"
+  "updated": "2026-12-22T20:38:56.434990-05:00"
 }
