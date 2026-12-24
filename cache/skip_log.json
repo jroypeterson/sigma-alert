@@ -4581,6 +4581,88 @@
           "reason": "stale_bar"
         }
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "mode": "close",
+      "skipped": [
+        {
+          "ticker": "AMBUB.DC",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "ANT",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "CINF",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "CSU",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "DELL",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "DH",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "DHR",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "FI",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "ITGR",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "KVUE",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "MDT",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "RL",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "SECTB.SS",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "STT",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "STX",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "TECH",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "VEEV",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "WOOF",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "WSM",
+          "reason": "stale_bar"
+        }
+      ]
     }
   ]
 }
