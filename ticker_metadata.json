@@ -7061,7 +7061,7 @@
     "subsector": "Biotech",
     "sub_subsector": "",
     "core": "",
-    "commercial": ""
+    "commercial": "Y"
   },
   "SYRS": {
     "name": "Syros Pharmaceuticals Inc",
@@ -7229,7 +7229,7 @@
     "subsector": "Biotech",
     "sub_subsector": "",
     "core": "",
-    "commercial": "Y"
+    "commercial": ""
   },
   "CNTN": {
     "name": "Canton Strategic Holdings Inc",
