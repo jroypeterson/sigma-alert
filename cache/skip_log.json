@@ -4709,6 +4709,164 @@
           "reason": "stale_bar"
         }
       ]
+    },
+    {
+      "date": "2026-12-29",
+      "mode": "close",
+      "skipped": [
+        {
+          "ticker": "1SXP.DE",
+          "reason": "gap_before_today"
+        },
+        {
+          "ticker": "ACH",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "AFX.DE",
+          "reason": "gap_before_today"
+        },
+        {
+          "ticker": "AMBUB.DC",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "AMP.IM",
+          "reason": "gap_before_today"
+        },
+        {
+          "ticker": "AMT",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "ANT",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "COH.AX",
+          "reason": "gap_before_today"
+        },
+        {
+          "ticker": "COLOB.DC",
+          "reason": "gap_before_today"
+        },
+        {
+          "ticker": "CSU",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "CTEC.LN",
+          "reason": "gap_before_today"
+        },
+        {
+          "ticker": "CVSG.L",
+          "reason": "gap_before_today"
+        },
+        {
+          "ticker": "DAE",
+          "reason": "gap_before_today"
+        },
+        {
+          "ticker": "DIA.MI",
+          "reason": "gap_before_today"
+        },
+        {
+          "ticker": "FI",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "FRE",
+          "reason": "gap_before_today"
+        },
+        {
+          "ticker": "GETIB.SS",
+          "reason": "gap_before_today"
+        },
+        {
+          "ticker": "GN.DC",
+          "reason": "gap_before_today"
+        },
+        {
+          "ticker": "GXI",
+          "reason": "gap_before_today"
+        },
+        {
+          "ticker": "INVH",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "ITGR",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "KVUE",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "LONN.CH",
+          "reason": "gap_before_today"
+        },
+        {
+          "ticker": "ONT.L",
+          "reason": "gap_before_today"
+        },
+        {
+          "ticker": "PPH",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "SECARE.SS",
+          "reason": "gap_before_today"
+        },
+        {
+          "ticker": "SECTB.SS",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "SFZN.SW",
+          "reason": "gap_before_today"
+        },
+        {
+          "ticker": "SHL.GY",
+          "reason": "gap_before_today"
+        },
+        {
+          "ticker": "SMH",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "SOM.AX",
+          "reason": "gap_before_today"
+        },
+        {
+          "ticker": "SOON",
+          "reason": "gap_before_today"
+        },
+        {
+          "ticker": "SRT.DE",
+          "reason": "gap_before_today"
+        },
+        {
+          "ticker": "STMN.SW",
+          "reason": "gap_before_today"
+        },
+        {
+          "ticker": "TECH",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "XRAY",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "YPSN",
+          "reason": "gap_before_today"
+        },
+        {
+          "ticker": "^W5000",
+          "reason": "stale_bar"
+        }
+      ]
     }
   ]
 }
