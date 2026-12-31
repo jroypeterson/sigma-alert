@@ -4867,6 +4867,96 @@
           "reason": "stale_bar"
         }
       ]
+    },
+    {
+      "date": "2026-12-30",
+      "mode": "close",
+      "skipped": [
+        {
+          "ticker": "ACH",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "AIQ",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "AMBUB.DC",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "ANT",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "BEN",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "CSU",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "CTEC.LN",
+          "reason": "gap_before_today"
+        },
+        {
+          "ticker": "CVSG.L",
+          "reason": "gap_before_today"
+        },
+        {
+          "ticker": "EWY",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "FI",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "GLW",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "ITGR",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "KVUE",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "MAGS",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "NVR",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "ONT.L",
+          "reason": "gap_before_today"
+        },
+        {
+          "ticker": "P",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "SECTB.SS",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "TECH",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "ZBH",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "^W5000",
+          "reason": "gap_before_today"
+        }
+      ]
     }
   ]
 }
