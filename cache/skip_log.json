@@ -4957,6 +4957,192 @@
           "reason": "gap_before_today"
         }
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "mode": "close",
+      "skipped": [
+        {
+          "ticker": "4543.T",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "6869.T",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "7701.T",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "7733.T",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "7741.T",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "8086.T",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "ACH",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "AHR",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "AMBUB.DC",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "ANT",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "ARE",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "BMY",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "BXP",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "CIGI",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "CP",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "CSU",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "CVX",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "DE",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "DH",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "ENSG",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "FI",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "FITB",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "HAPV3.SA",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "HST",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "ITGR",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "ITW",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "KRC",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "KVUE",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "LII",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "MDLZ",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "MPWR",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "NUE",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "O",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "PCG",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "RDOR3",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "SECTB.SS",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "STLD",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "SYK",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "T",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "TECH",
+          "reason": "insufficient_history"
+        },
+        {
+          "ticker": "USB",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "VEEV",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "VLTO",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "VTR",
+          "reason": "stale_bar"
+        },
+        {
+          "ticker": "WTW",
+          "reason": "stale_bar"
+        }
+      ]
     }
   ]
 }
