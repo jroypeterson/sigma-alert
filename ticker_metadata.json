@@ -413,7 +413,7 @@
     "subsector": "Biotech",
     "sub_subsector": "",
     "core": "",
-    "commercial": "Y"
+    "commercial": ""
   },
   "A": {
     "name": "Agilent Technologies, Inc.",
@@ -821,7 +821,7 @@
     "subsector": "Biotech",
     "sub_subsector": "",
     "core": "",
-    "commercial": "Y"
+    "commercial": ""
   },
   "ALKEM.NS": {
     "name": "Alkem Laboratories Limited",
@@ -5925,7 +5925,7 @@
     "subsector": "Biotech",
     "sub_subsector": "",
     "core": "",
-    "commercial": "Y"
+    "commercial": ""
   },
   "PRCT": {
     "name": "PROCEPT BioRobotics Corporation",
